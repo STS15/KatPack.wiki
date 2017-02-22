@@ -73,16 +73,51 @@ We bring you this special pack to enjoy with your friends! The staff team decide
     <h3>Wooden Hoe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/974418b5c0534440a8253a66c6c8c6a9.png" style="width:width;height:height;"></a>
       </div>
+      </div>
+      
+      <!-- Stone Tools -->
+    <div data-role="collapsible">
+    <h2>Stone Tools</h2>
+    
+    <div data-role="collapsible">
+    <h3>Stone Rod</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/42d73a147f8b472e9e8604a8b230b0fd.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Stone Pickaxe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/55a7839c0bbb4b3b87a25e2588c6c480.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Stone Sword</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/ef5036942aef42049dbfcd7d4887a5ae.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Stone Axe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/21bb69ce204f4b3aaa11cd1470da0de1.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Stone Shovel</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/828138288d1d463290ce920b3be6dcb1.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Stone Hoe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/fd706f9c75354cfb8ed9a02625a74a6c.png" style="width:width;height:height;"></a>
       
       
       
+      </div>
     </div>
     
     <h2>Tinkers Construct</h2>
       
     <!-- Crafting Station -->
     <div data-role="collapsible">
-    <h6>Crafting Station</h6>
+    <h3>Crafting Station</h3>
       <a href="#"><img src="http://image.prntscr.com/image/a83856493a994927b9d1418524ebf61f.png" style="width:width;height:height;"></a>
       </div>
       
