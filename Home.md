@@ -23,9 +23,8 @@ We bring you this special pack to enjoy with your friends! The staff team decide
   <div data-role="main" class="ui-content">
     <h2>Minecraft</h2>
     <div data-role="collapsible">
-    <h4>A</h4>
+    <h4>Crafting Bench</h4>
       <a href="#"><img src="http://image.prntscr.com/image/a31fe8fa5fc04cd7a3c684afb9e4b612.png" alt="some_text" style="width:width;height:height;"></a>
-      <a href="#">Agnes</a>
     </div>
 
     <div data-role="collapsible">
