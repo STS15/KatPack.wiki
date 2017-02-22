@@ -7,16 +7,8 @@ We bring you this special pack to enjoy with your friends! The staff team decide
 <html>
 <body>
 <button on-click="toggle">toggle collapse</button>
-
 <iron-collapse id="collapse">
-  <div>Content goes here...</div>
+  <div><img src="http://image.prntscr.com/image/a83856493a994927b9d1418524ebf61f.png" style="width:width;height:height;"></div>
 </iron-collapse>
-      
-    <!-- Crafting Station -->
-    <div data-role="collapsible">
-    <h3>Crafting Station</h3>
-      <a href="#"><img src="http://image.prntscr.com/image/a83856493a994927b9d1418524ebf61f.png" style="width:width;height:height;"></a>
-      </div>
-
 </body>
 </html>
