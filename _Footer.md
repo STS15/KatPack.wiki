@@ -1,1 +1,1 @@
-Copyright STS15
+Copyright STS15;  To be hosted only by KookyKraftMC unless otherwise specified.
