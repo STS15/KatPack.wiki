@@ -143,10 +143,40 @@ We bring you this special pack to enjoy with your friends! The staff team decide
       <div data-role="collapsible">
     <h3>Iron Hoe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/e575b8b7511249d8a4d6597447ce4747.png" style="width:width;height:height;"></a>
-     
-      
-      
       </div>
+      </div>
+      
+      <!-- Diamond Tools -->
+    <div data-role="collapsible">
+    <h2>Diamond Tools</h2>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Pickaxe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/e620f10c561141548d6e5dc5768b2fae.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Sword</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/616bdc287ab744059dddbde6110fcf4a.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Axe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/cbebc45eadb54b3e83330b1f1fe14e0c.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Shovel</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/921ffc2b3aa94b9694d1c4fe51fb7cdf.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Hoe</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/b7be617284df43e298c4c165502255ff.png" style="width:width;height:height;"></a>
+      </div>
+      
+      
+      
     </div>
     
     <h2>Tinkers Construct</h2>
