@@ -27,27 +27,13 @@ We bring you this special pack to enjoy with your friends! The staff team decide
       <a href="#"><img src="http://image.prntscr.com/image/a31fe8fa5fc04cd7a3c684afb9e4b612.png" alt="some_text" style="width:width;height:height;"></a>
     </div>
 
-    <div data-role="collapsible">
-    <h4>B</h4>
-    <ul data-role="listview">
-       <li><a href="#">Billy</a></li>
-       <li><a href="#">Bob</a></li>
-    </ul>
-    </div>
 
-    <div data-role="collapsible">
-    <h4>C</h4>
-    <ul data-role="listview">
-      <li><a href="#">Calvin</a></li>
-      <li><a href="#">Cameron</a></li>
-      <li><a href="#">Chloe</a></li>
-      <li><a href="#">Christina</a></li>
-    </ul>
-    </div>
+
+
   </div>
 
   <div data-role="footer">
-    <h1>Insert Footer Text Here</h1>
+    <h1></h1>
   </div>
 </div> 
 
