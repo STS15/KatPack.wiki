@@ -6,13 +6,10 @@
 <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
 </head>
 <body>
-<div>
-<h2>Tinkers Construct</h2>
+    <h2>Tinkers Construct</h2>
     <div data-role="collapsible">
     <h3>Crafting Station</h3>
       <a href="#"><img src="http://image.prntscr.com/image/a83856493a994927b9d1418524ebf61f.png" style="width:width;height:height;"></a>
       </div>
-
-
 </body>
 </html>
