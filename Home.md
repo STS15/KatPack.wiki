@@ -17,7 +17,7 @@ We bring you this special pack to enjoy with your friends! The staff team decide
 
 <div data-role="page" id="pageone">
   <div data-role="header">
-    <h1>MOD CHANGES</h1>
+    <h1>Crafting Changes</h1>
   </div>
 
   <div data-role="main" class="ui-content">
