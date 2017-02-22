@@ -5,7 +5,6 @@ Welcome to KookyKraftMC's first ever custom modpack, brought to you by everyone 
 
 We bring you this special pack to enjoy with your friends! The staff team decided on which mods to add based on the analysis of most popular modpacks. This modpack is mostly a tech pack that includes powerhouse mods for full automation.  This pack is designed to be lightweight to work on most computers.  Your adventure awaits you!
 
-<!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
