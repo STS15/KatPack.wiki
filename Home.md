@@ -147,6 +147,31 @@ We bring you this special pack to enjoy with your friends! The staff team decide
       </div>
       </div>
       
+      <!-- Iron Armor -->
+    <div data-role="collapsible">
+    <h2>Iron Armor</h2>
+      
+      <div data-role="collapsible">
+    <h3>Iron Helmet</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/b1557e737d3d4038960b421ef948ce48.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Iron Chestplate</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/b935bb4813754c60b94f19ee9d205933.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Iron Leggings</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/bcbb4a8f5d8342c2a0a9c9a31e276230.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Iron Boots</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/6d1a3a40613647f6916147ad2cfe5c57.png" style="width:width;height:height;"></a>
+      </div>
+      </div>
+      
       <!-- Diamond Tools -->
     <div data-role="collapsible">
     <h2>Diamond Tools</h2>
@@ -175,10 +200,38 @@ We bring you this special pack to enjoy with your friends! The staff team decide
     <h3>Diamond Hoe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/b7be617284df43e298c4c165502255ff.png" style="width:width;height:height;"></a>
       </div>
+      </div>
+      
+      <!-- Diamond Armor -->
+    <div data-role="collapsible">
+    <h2>Diamond Armor</h2>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Helmet</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/c974a32ba51f4d9aa3544e2b7dae888c.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Chestplate</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/b39d581623da4d279d602a504cb0d264.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Leggings</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/9513cff92f3542a08cf345840b73d5c2.png" style="width:width;height:height;"></a>
+      </div>
+      
+      <div data-role="collapsible">
+    <h3>Diamond Boots</h3>
+      <a href="#"><img src="http://image.prntscr.com/image/b9a7b3e6144d4b6b97360fc50728b9bc.png" style="width:width;height:height;"></a>
+      </div>
+      </div>
       
       
       
-    </div>
+      
+      
+    
     
     <h2>Tinkers Construct</h2>
       
