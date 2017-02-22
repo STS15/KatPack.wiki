@@ -23,54 +23,54 @@ We bring you this special pack to enjoy with your friends! The staff team decide
     <h2>Minecraft</h2>
     <!-- Crafting Bench -->
     <div data-role="collapsible">
-    <h4>Crafting Bench</h4>
+    <h3>Crafting Bench</h3>
       <a href="#"><img src="http://image.prntscr.com/image/a31fe8fa5fc04cd7a3c684afb9e4b612.png" style="width:width;height:height;"></a>
     </div>
  
     <!-- Stone Slabs -->
     <div data-role="collapsible">
-    <h5>Stone Slabs</h5>
+    <h3>Stone Slabs</h3>
       <a href="#"><img src="http://image.prntscr.com/image/4ed748ecb9974bcfb498b23350914727.png" style="width:width;height:height;"></a>
       </div>
       
     <!-- Furnace -->
     <div data-role="collapsible">
-    <h6>Furnace</h6>
+    <h3>Furnace</h3>
       <a href="#"><img src="http://image.prntscr.com/image/82ec54b26ae746b5b08963500d69febf.png" style="width:width;height:height;"></a>
       </div>
       
       <!-- Ocelot Egg -->
     <div data-role="collapsible">
-    <h6>Ocelot Spawn Egg</h6>
+    <h3>Ocelot Spawn Egg</h3>
       <a href="#"><img src="http://image.prntscr.com/image/809ff2fc6ef7452a9e313743f8f4cc02.png" style="width:width;height:height;"></a>
       </div>
       
       <!-- Wooden Tools -->
     <div data-role="collapsible">
-    <h6>Wooden Tools</h6>
+    <h2>Wooden Tools</h2>
       
       <div data-role="collapsible">
-    <h6>Wooden Pickaxe</h6>
+    <h3>Wooden Pickaxe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/493f0d24885144ee81a9541463b7d270.png" style="width:width;height:height;"></a>
       </div>
       
       <div data-role="collapsible">
-    <h6>Wooden Sword</h6>
+    <h3>Wooden Sword</h3>
       <a href="#"><img src="http://image.prntscr.com/image/727829c8abbf4390bd66f3e36f07551e.png" style="width:width;height:height;"></a>
       </div>
       
       <div data-role="collapsible">
-    <h6>Wooden Axe</h6>
+    <h3>Wooden Axe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/a3813b4066644bf5830111cde555172e.png" style="width:width;height:height;"></a>
       </div>
       
       <div data-role="collapsible">
-    <h6>Wooden Shovel</h6>
+    <h3>Wooden Shovel</h3>
       <a href="#"><img src="http://image.prntscr.com/image/837f960055864503bab684df3dd4a2da.png" style="width:width;height:height;"></a>
       </div>
       
       <div data-role="collapsible">
-    <h6>Wooden Hoe</h6>
+    <h3>Wooden Hoe</h3>
       <a href="#"><img src="http://image.prntscr.com/image/974418b5c0534440a8253a66c6c8c6a9.png" style="width:width;height:height;"></a>
       </div>
       
